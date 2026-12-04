@@ -492,7 +492,7 @@ services:
   ## - Routed via Traefik under path `/uat`
   ##
   uat:
-    image: ${UAT_IMAGE-reportportal/service-authorization:5.15.3}
+    image: ${UAT_IMAGE-reportportal/service-authorization:5.15.4}
     build: ./service-authorization
     logging:
       <<: *logging
