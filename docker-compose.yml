@@ -415,7 +415,7 @@ services:
   ## - Routed via Traefik under path `/api`
   ##
   api:
-    image: ${API_IMAGE-reportportal/service-api:5.15.7}
+    image: ${API_IMAGE-reportportal/service-api:5.15.8}
     build: ./service-api
     logging:
       <<: *logging
@@ -687,7 +687,7 @@ services:
   ##
   ##
   analyzer:
-    image: ${ANALYZER_IMAGE-reportportal/service-auto-analyzer:5.15.6}
+    image: ${ANALYZER_IMAGE-reportportal/service-auto-analyzer:5.15.8}
     build: ./service-auto-analyzer
     logging:
       <<: *logging
